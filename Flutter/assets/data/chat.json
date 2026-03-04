@@ -1,0 +1,213 @@
+{
+  "survey_data": [
+    {
+      "variable": "الفئة العمرية",
+      "keywords": ["الفئة العمرية", "العمر","عمر","أعمار","age","age group"],
+      "description": "توزيع المشاركين حسب الأعمار ",
+      "values": [
+         {"category": "أقل من 20 سنة", "count": 21, "percentage": 17},
+        {"category": "20-29", "count": 39, "percentage": 32},
+        {"category": "30-39", "count": 35, "percentage": 28},
+        {"category": "40-49", "count": 17, "percentage": 14},
+        {"category": "50 فأكثر", "count": 11, "percentage": 9}
+      ]
+    },
+    {
+      "variable": "المستوى التعليمي",
+      "keywords": ["المستوى التعليمي", "التعليم"],
+      "description": "توزيع المشاركين حسب المستوى التعليمي",
+      "values": [
+         {"category": "ثانوي أو أقل", "count": 47, "percentage": 38},
+        {"category": "إجازة جامعية", "count": 64, "percentage": 52},
+        {"category": "دراسات عليا", "count": 12, "percentage": 10}
+      ]
+    },
+    {
+      "variable": "مكان الإقامة",
+      "keywords": ["مكان الإقامة", "الإقامة", "السكن"],
+      "description": "توزيع المشاركين حسب مكان الإقامة",
+      "values": [
+         {"category": "دمشق", "count": 72, "percentage": 59},
+        {"category": "ريف دمشق", "count": 32, "percentage": 26},
+        {"category": "إحدى المحافظات السورية الأخرى", "count": 19, "percentage": 15}
+      ]
+    },
+    {
+      "variable": "استخدام الإنترنت",
+      "keywords": ["استخدام الإنترنت","Internet use"],
+      "description": "توزيع المشاركين حسب استخدام الإنترنت",
+      "values": [
+          {"category": "أكثر من 4 ساعات يومياً", "count": 78, "percentage": 63},
+          {"category": "أقل من 4 ساعات يومياً", "count": 37, "percentage": 30},
+          {"category": "عدة مرات في الأسبوع", "count": 5, "percentage": 4},
+            {"category": "مرة واحدة في الأسبوع أو أقل", "count": 3, "percentage": 3}
+      
+      
+      ]
+    },
+    {
+      "variable": "استخدام التطبيقات",
+      "keywords": ["استخدام التطبيقات",  "apps usage","applications","“use applications"],
+      "description": "نسبة المشاركين الذين يستخدمون التطبيقات الرقمية",
+      "values": [
+         {"category": "يستخدم  التطبيقات الرقمية", "count": 102, "percentage": 83},
+         {"category": "لا يستخدم التطبيقات الرقمية", "count": 21, "percentage": 17}
+       
+      ]
+    },
+    {
+      "variable": "أنواع التطبيقات الرقمية",
+      "keywords": ["أنواع التطبيقات", "application types","digital applications","التطبيقات الرقمية"],
+      "description": "أنواع التطبيقات الرقمية المستخدمة ونسبها",
+      "values": [
+         {"category": "تطبيقات تعليمية", "count": 63, "percentage": 62},
+         {"category": "التوصيل والتجارة الإلكترونية", "count": 60, "percentage": 60},
+         {"category": "الدفع الإلكتروني", "count": 45, "percentage": 44},
+         {"category": "تطبيقات أخرى", "count":32, "percentage": 31},
+         {"category": "تطبيقات صحية", "count": 25, "percentage": 24}
+      ],
+        "chart_path": "assets/images/digital_apps_usage.png",
+      "chart_caption":"أنواع التطبيقات الرقمية المستخدمة"
+    },
+    {
+      "variable": "استقرار الكهرباء",
+      "keywords": ["استقرار الكهرباء", "الكهرباء","كهرباء","Electricity stability","Electricity"],
+      "description": "تأثير استقرار الكهرباء على استخدام التطبيقات",
+      "mean": 3.37,
+      "median": 4,
+      "std": 1.48
+    },
+    {
+      "variable": "جودة الإنترنت",
+      "keywords": ["جودة الإنترنت", "الإنترنت", "شبكة","Internet quality","Internet","network"],
+      "description": "تقييم المشاركين لجودة الإنترنت",
+      "mean": 3.11,
+      "median": 4,
+      "std": 1.51
+    },
+    {
+      "variable": "المعرفة بالتطبيقات",
+      "keywords": ["المعرفة بالتطبيقات", "معرفة التطبيقات", "apps knowledge","knowledge","الخبرة"],
+      "description": "مدى معرفة المشاركين باستخدام التطبيقات الرقمية",
+      "mean": 3.37,
+      "median": 3,
+      "std": 1.37
+    },
+    {
+      "variable": "توفير الوقت والجهد",
+      "keywords": ["توفير الوقت", "توفير الجهد", "time saving","Save effort","الوقت","الجهد","جهد","وقت"],
+      "description": "مدى استفادة المشاركين من التطبيقات لتوفير الوقت والجهد",
+      "mean": 4.29,
+      "median": 4,
+      "std": 1.02
+    },
+    {
+      "variable": "العائق المالي",
+      "keywords": ["العائق المالي", "التكلفة", "مال","financial obstacle","financial","money", "الكلفة","cost"],
+      "description": "تقييم المشاركين للعائق المالي في استخدام التطبيقات",
+      "mean": 3.18,
+      "median": 3,
+      "std": 1.29
+    },
+    {
+      "variable": "الثقة بحماية البيانات",
+"keywords": ["الثقة بالبيانات", "حماية البيانات","trust","ثقة"],
+      "description": "مدى ثقة المشاركين في حماية بياناتهم عند استخدام التطبيقات",
+      "mean": 3.24,
+      "median": 4,
+      "std": 0.85
+    },
+    {
+      "variable": "الشعور بالأمان",
+      "keywords": ["الأمان", "شعور بالأمان", "security", "privacy"],
+      "description": "مدى شعور المشاركين بالأمان عند استخدام التطبيقات",
+      "mean": 3.29,
+      "median": 3,
+      "std": 0.87
+    },
+    {
+      "variable": "التفضيل الرقمي",
+      "keywords": ["التفضيل الرقمي", "digital preference","يفضل","preference","التفضيل"],
+      "description": "تفضيل المشاركين استخدام التطبيقات الرقمية بدل الطرق التقليدية",
+      "mean": 3.15,
+      "median": 3,
+      "std": 0.92
+    },
+    {
+      "variable": "الاستعداد للاستمرار",
+      "keywords": ["الاستعداد للاستمرار", "استمرار", "continuity"],
+      "description": "مدى استعداد المشاركين للاستمرار باستخدام التطبيقات الرقمية",
+      "mean": 3.28,
+      "median": 3,
+      "std": 0.95
+    },
+     {
+      "variable": "تحديات استخدام التطبيقات الرقمية",
+      "keywords": ["تحديات ", "التحديات", "Challenges"],
+      "description": "يعاني المشاركون من التحديات التالية",
+     "values": [
+         {"category": "ضعف الإنترنت ", "count": 92, "percentage": 75},
+        {"category": "انقطاع الكهرباء", "count": 56, "percentage": 45.5},
+        {"category": "قلة الثقة بالتطبيقات", "count": 38, "percentage": 31},
+        {"category": "الكلفة", "count": 40, "percentage": 32},
+        {"category": "صعوبة الاستخدام ", "count":21, "percentage": 17},
+        {"category": "لا أستخدم التطبيقات الرقمية", "count":10, "percentage": 8}
+      ],
+      "chart_path": "assets/images/digital_challenges_chart.png",
+      "chart_caption":"تحديات استخدام التطبيقات الرقمية"
+    },
+     {
+      "variable": "العامل الأكثر أهمية لنجاح التطبيقات الرقمية",
+      "keywords": ["عامل", "عوامل نجاح", "العامل","factor","success","نجاح", "عوامل النجاح"],
+      "description": "العامل الأكثر أهمية لنجاح التطبيقات الرقمية",
+      "values": [
+         {"category": "تحسين البنية التحتية", "count": 31, "percentage": 25},
+        {"category": "زيادة الوعي الرقمي", "count": 44, "percentage": 36},
+        {"category": "تخفيض التكاليف", "count": 25, "percentage": 20},
+        {"category": "تعزيز الأمان والثقة", "count": 23, "percentage": 19}
+      ],
+      "chart_path": "assets/images/success_factor_chart.png",
+      "chart_caption":"العامل الأهم لنجاح التطبيقات"
+    },
+
+
+
+    {
+      "variable": "مؤشر البنية التحتية",
+      "keywords": ["مؤشر البنية", "البنية التحتية", "infrastructure"],
+      "description": "متوسط تقييم البنية التحتية لكل المشاركين",
+      "mean": 3.05,
+      "median": 3,
+      "std": 0.84
+    },
+    {
+      "variable": "مؤشر الوعي والقدرة الاقتصادية",
+      "keywords": ["مؤشر الوعي", "القدرة الاقتصادية", "awareness","الوعي"],
+      "description": "متوسط تقييم الوعي والقدرة الاقتصادية لكل المشاركين",
+      "mean": 3.49,
+      "median": 3.33,
+      "std": 0.82
+    },
+    {
+      "variable": "مؤشر الثقة والتقبل",
+      "keywords": ["مؤشر الثقة", "تقبل", "trust acceptance"],
+      "description": "متوسط تقييم الثقة والتقبل لكل المشاركين",
+      "mean": 3.53,
+      "median": 3.5,
+      "std": 0.99
+    },
+    {
+      "variable": "مؤشر الجاهزية الرقمية الكلي",
+      "keywords": ["المؤشر الكلي", "جاهزية رقمية", "overall readiness","مؤشر الجاهزية"],
+      "description": "المستوى الكلي للجاهزية الرقمية للسوق السورية",
+      "mean": 3.36,
+      "median": 3.33,
+      "std": 0.634,
+      "level": "جاهزية متوسطة",
+       "chart_path": "assets/images/readiness_box.png",
+      "chart_caption":"يبين الشكل تمركز القيم حول الوسيط (3.33) مع تشتت معتدل يعكسه امتداد الصندوق وحدود القيم مما يدل على أن أغلب المشاركين يتمركزون ضمن المستوى المتوسط من الجاهزية الرقمية مع تفاوت محدود بين آرائهم وهو ما يتسق مع قيمة الانحراف المعياري (0.634)."
+    }
+  
+  ]
+
+}

@@ -1,0 +1,12 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\lib",
+    "\\lib\\core",
+    "\\lib\\features",
+    "\\lib\\features\\auth",
+    "\\lib\\features\\auth\\login"
+  ],
+  "SelectedNode": "\\lib\\features\\auth\\login\\controller.dart",
+  "PreviewInSolutionExplorer": false
+}
